@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weirdozt Shorts Studio — Official App Homepage</title>
+  <style>
+    :root {
+      --bg: #eef1f4;
+      --card: #f8fafc;
+      --ink: #0b0d10;
+      --muted: #5a6472;
+      --line: rgba(11, 13, 16, 0.16);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 24px 72px;
+    }
+    header {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 32px;
+    }
+    .kicker {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    h1 {
+      margin: 8px 0 6px;
+      font-size: 32px;
+      letter-spacing: -0.02em;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    ul { padding-left: 20px; margin: 8px 0 0; }
+    li { margin-bottom: 6px; }
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-size: 14px;
+    }
+    a { color: var(--ink); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="kicker">WEIRDOZT // OFFICIAL CREATOR TOOL</div>
+      <h1>Weirdozt Shorts Studio</h1>
+      <p style="margin:0;color:var(--muted)">
+        Local desktop video production and publishing studio for the Weirdozt YouTube channel.
+      </p>
+    </header>
+
+    <section class="card">
+      <h2>About the Application</h2>
+      <p>
+        <strong>Weirdozt Shorts Studio</strong> is a local creator workflow application designed to
+        produce vertical 9:16 Roblox car facts short-form videos and publish them directly to the
+        authorized creator's YouTube channel via the official YouTube Data API v3.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>How YouTube API Data Is Used</h2>
+      <ul>
+        <li><strong>Video Publishing (<code>youtube.upload</code>):</strong> Uploads rendered vertical Shorts videos along with creator-approved titles, descriptions, tags, and privacy settings.</li>
+        <li><strong>Performance Tracking (<code>youtube.readonly</code>):</strong> Reads basic view, like, and comment counts of the creator's own uploaded videos for local analytics.</li>
+        <li><strong>100% Local Processing:</strong> OAuth tokens and video analytics are stored strictly on the user's local machine and are never sent to external third-party servers.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Contact &amp; Support</h2>
+      <p style="margin:0">
+        For support or privacy inquiries regarding Weirdozt Shorts Studio, please contact the developer at:
+        <strong><a href="mailto:weirdoztt@gmail.com">weirdoztt@gmail.com</a></strong>
+      </p>
+    </section>
+
+    <footer>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+      <span style="color:var(--muted);margin-left:auto">&copy; 2026 Weirdozt</span>
+    </footer>
+  </div>
+</body>
+</html>
